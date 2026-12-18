@@ -1,0 +1,77 @@
+{
+  "name": "@gradescom/nuxt",
+  "version": "1.0.0",
+  "description": "Grades.com reviews for Nuxt: a module with a GradesReviews component that shows your Google reviews and reviews from other sites with a Grades.com review widget (rating badge, carousel, grid, list, spotlight, floating badge).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Grades.com <support@grades.com> (https://www.grades.com)",
+  "homepage": "https://www.grades.com/integrations",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smart-sites/nuxt-grades-reviews.git"
+  },
+  "bugs": "https://github.com/smart-sites/nuxt-grades-reviews/issues",
+  "keywords": [
+    "nuxt",
+    "nuxt-module",
+    "nuxt3",
+    "nuxt4",
+    "vue",
+    "grades.com",
+    "grades",
+    "reviews",
+    "google reviews",
+    "review widget",
+    "testimonials",
+    "star rating",
+    "ratings",
+    "reputation"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/types.d.mts",
+      "import": "./dist/module.mjs"
+    }
+  },
+  "main": "./dist/module.mjs",
+  "types": "./dist/types.d.mts",
+  "typesVersions": {
+    "*": {
+      ".": [
+        "./dist/types.d.mts"
+      ]
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "prepack": "nuxt-module-build build",
+    "build": "nuxt-module-build build",
+    "dev:prepare": "nuxt-module-build build --stub && nuxt-module-build prepare",
+    "test": "nuxt-module-build build && vitest run"
+  },
+  "dependencies": {
+    "@nuxt/kit": "^4.0.0"
+  },
+  "devDependencies": {
+    "@nuxt/module-builder": "^1.0.4",
+    "@nuxt/schema": "^4.7.1",
+    "@nuxt/test-utils": "^4.5.0",
+    "jsdom": "^27.4.0",
+    "nuxt": "^4.7.1",
+    "typescript": "^5.9.0",
+    "vitest": "^4.0.0",
+    "vue": "^3.5.0"
+  },
+  "engines": {
+    "node": ">=18.12.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
